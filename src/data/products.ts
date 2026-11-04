@@ -17,7 +17,7 @@ export const productFamilies: ProductFamily[] = [
   {
     id: "worm-gearbox",
     name: "Worm Gearbox",
-    summary: "Worm reduction gearboxes, including screw jacks and linear actuators.",
+    summary: "Worm gearboxes are used to reduce speed and transmit torque between shafts arranged at an angle, commonly 90 degrees. Their compact construction and availability of different reduction ratios and mounting configurations make them suitable for a variety of industrial drive applications.",
     imageUrl: "/products/Sv-series-gearbox.png",
     products: [
       {
@@ -43,7 +43,7 @@ export const productFamilies: ProductFamily[] = [
   {
     id: "helical-gear-motor",
     name: "Helical Gear Motor / Gearbox",
-    summary: "Helical geared motors and gearboxes in inline, parallel, mini, and screw conveyor arrangements.",
+    summary: "Geared motors combine an electric motor with a gearbox to provide a suitable output speed and torque for a particular machine or application. Product selection depends on the required power, speed, ratio, mounting arrangement and operating conditions.",
     imageUrl: "/products/Inline-helical-gearmoter_ gearbox.png",
     products: [
       {
@@ -75,7 +75,7 @@ export const productFamilies: ProductFamily[] = [
   {
     id: "parallel-shaft-helical",
     name: "Parallel Shaft Helical Gearbox",
-    summary: "Parallel shaft helical gearboxes for extruder and crane duty.",
+    summary: "Helical gearboxes use angled gear teeth to transmit power between shafts. Depending on their design and configuration, they can support smooth power transmission, different speed reduction requirements and a wide range of industrial applications.",
     imageUrl: "/products/Extruder-duty-gearbox.png",
     products: [
       {

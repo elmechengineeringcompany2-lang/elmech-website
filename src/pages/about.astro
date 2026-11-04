@@ -1,76 +1,189 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+const products = [
+  { name: "Industrial Gearboxes", href: "/products", image: "/products/Extruder-duty-gearbox.png" },
+  { name: "Worm Reduction Gearboxes", href: "/products#worm-gearbox", image: "/products/Sv-series-gearbox.png" },
+  { name: "Helical Gearboxes", href: "/products#parallel-shaft-helical", image: "/products/Helical-gearbox-for-crane-duity.png" },
+  { name: "RV Worm Gearboxes", href: "/products#worm-gearbox", image: "/products/screwjack-Linear-actuator.png" },
+  { name: "Geared Motors", href: "/products#helical-gear-motor", image: "/products/Inline-helical-gearmoter_ gearbox.png" },
+  { name: "Planetary Gearboxes", href: "/products#planetary-gearbox", image: "/products/Inline-plannatery-gearbox.png" },
+  { name: "Helical Bevel Gearboxes", href: "/products#parallel-shaft-helical", image: "/products/Right-Angle-planetary-gearbox.png" },
+  { name: "Other Power Transmission Solutions", href: "/products", image: "/products/Mini-motor.png" },
+];
+
+const reasons = [
+  { title: "30+ Years of Engineering Experience", text: "Experience built around industrial manufacturing and power transmission requirements." },
+  { title: "Nearly 30,000 Sq. Ft. Manufacturing Facility", text: "Infrastructure supporting our manufacturing operations." },
+  { title: "Modern Manufacturing Capabilities", text: "Machinery and processes focused on precision, consistency, and efficiency." },
+  { title: "Quality-Focused Approach", text: "Attention to manufacturing processes and product reliability." },
+  { title: "Cost-Effective Solutions", text: "A commitment to delivering better quality at an affordable price." },
+  { title: "Customer-Centric Approach", text: "Understanding application requirements and building long-term business relationships." },
+];
 ---
 
-<Layout title="About Us | Elmech Engineering Company" description="Technical excellence in industrial power transmission and custom gear engineering.">
-  <!-- Hero Section -->
+<Layout title="About Us | Elmech Engineering Company" description="At Elmech Engineering Company (EEC), reliable industrial performance begins with precision engineering, quality manufacturing, and a commitment to customer satisfaction.">
   <section class="relative py-24 border-b border-slate-200 overflow-hidden bg-slate-900">
     <div class="absolute inset-0 z-0">
       <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop" alt="Industrial Manufacturing Plant" class="w-full h-full object-cover filter brightness-90 contrast-105" />
     </div>
     <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-[1px] z-0"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-slate-950/60 via-slate-900/30 to-transparent z-0"></div>
-    
+
     <div class="container mx-auto px-4 relative z-10">
       <div class="max-w-3xl">
         <div class="inline-flex items-center gap-2 bg-white/15 border border-white/25 text-blue-300 font-bold px-4 py-1.5 rounded-full mb-6 text-xs uppercase tracking-wider backdrop-blur-md shadow-sm">
-          Engineering Excellence
+          Geared Up to Perform
         </div>
-        <h1 class="text-4xl md:text-6xl font-black text-white mb-6 tracking-tight drop-shadow-lg">About <span class="text-blue-400">Elmech Engineering</span></h1>
+        <h1 class="text-4xl md:text-6xl font-black text-white mb-6 tracking-tight drop-shadow-lg">About <span class="text-blue-400">Elmech Engineering Company</span></h1>
         <p class="text-lg md:text-xl text-slate-200 font-medium leading-relaxed drop-shadow-md">
-          Established in Vatva GIDC, Ahmedabad, we have consistently embraced technological innovation to deliver precision power transmission solutions.
+          At Elmech Engineering Company (EEC), we believe that reliable industrial performance begins with precision engineering, quality manufacturing, and a commitment to customer satisfaction.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- History & Capabilities -->
   <section class="py-20 bg-slate-50 border-b border-slate-200">
-    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <div class="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
       <div>
-        <h2 class="text-3xl font-extrabold text-slate-900 mb-6 tracking-tight">Who We Are</h2>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">Who We Are</h2>
         <p class="text-slate-700 font-medium mb-5 leading-relaxed">
-          <strong>Elmech Engineering Company</strong> supplies robust reduction gears for cement, plastics, chemical processing, material handling, cranes and heavy machinery, including custom gearboxes and the Transmech series.
+          With over 30+ years of engineering experience, EEC has built its foundation on technical expertise, manufacturing excellence, and a clear understanding of industrial power transmission requirements. We specialize in manufacturing industrial gearboxes and geared motors designed to deliver dependable performance across a wide range of industrial applications.
         </p>
         <p class="text-slate-700 font-medium leading-relaxed">
-          Ever since Elmech Engineering Company's establishment 25 years ago, we have strived to achieve new frontiers of technical excellence. Gear units are manufactured in adaptable, SU and Fix mounting types, from 44.5 mm to 304.8 mm centre distance, and from 5:1 to 70:1 in single stage up to 4900:1 in double stage.
+          Our focus is on developing practical, reliable, and cost-effective power transmission solutions that help industries operate efficiently and achieve their operational goals.
         </p>
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5">
+            <p class="text-3xl font-black text-blue-600">30+</p>
+            <p class="mt-1 text-sm font-semibold text-slate-700">Years of engineering experience</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5">
+            <p class="text-3xl font-black text-blue-600">30,000</p>
+            <p class="mt-1 text-sm font-semibold text-slate-700">Sq. ft. manufacturing facility</p>
+          </div>
+        </div>
       </div>
       <div class="grid grid-cols-2 gap-4">
-        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1000&auto=format&fit=crop" alt="Precision Worm Gear" class="rounded-xl shadow-lg w-full h-52 object-cover transition-transform duration-300 hover:scale-105" />
-        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1000&auto=format&fit=crop" alt="CNC Gear Machining" class="rounded-xl shadow-lg w-full h-52 object-cover mt-8 transition-transform duration-300 hover:scale-105" />
+        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1000&auto=format&fit=crop" alt="Precision worm gear" class="rounded-2xl shadow-lg w-full h-56 md:h-72 object-cover" />
+        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1000&auto=format&fit=crop" alt="CNC gear machining" class="rounded-2xl shadow-lg w-full h-56 md:h-72 object-cover mt-8" />
       </div>
     </div>
   </section>
 
-  <!-- Key Stats & Benchmarks -->
   <section class="py-20 bg-white border-b border-slate-200">
     <div class="container mx-auto px-4">
-      <div class="text-center mb-16">
-        <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">Our Performance Benchmarks</h2>
-        <p class="text-slate-600 font-medium max-w-2xl mx-auto">Built on rigorous quality assurance and customer trust across India and overseas.</p>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="relative">
+          <img src="/products/Extruder-duty-gearbox.png" alt="Elmech extruder duty gearbox" class="w-full h-[28rem] object-contain bg-slate-100 rounded-3xl shadow-lg" />
+          <div class="absolute bottom-5 left-5 right-5 rounded-2xl bg-white/95 backdrop-blur px-5 py-4 shadow-lg border border-slate-200">
+            <p class="text-sm font-bold text-slate-900">Nearly 30,000 sq. ft.</p>
+            <p class="text-sm text-slate-600">Space and infrastructure for diverse industrial requirements.</p>
+          </div>
+        </div>
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-8 tracking-tight">Our Manufacturing Excellence</h2>
+          <div class="space-y-6">
+            <div class="border-l-4 border-blue-600 pl-5">
+              <h3 class="font-bold text-slate-900 mb-2">Manufacturing capabilities</h3>
+              <p class="text-slate-700 font-medium leading-relaxed">Quality begins with the right manufacturing capabilities. At EEC, our manufacturing facility, spanning nearly 30,000 sq. ft., provides the space and infrastructure to support our manufacturing operations and serve diverse industrial requirements.</p>
+            </div>
+            <div class="border-l-4 border-blue-600 pl-5">
+              <h3 class="font-bold text-slate-900 mb-2">Modern machinery</h3>
+              <p class="text-slate-700 font-medium leading-relaxed">Equipped with modern machinery and manufacturing capabilities, we emphasize precision, consistency, and efficiency throughout our production processes. From machining and component manufacturing to assembly and quality checks, we strive to maintain the standards necessary for reliable industrial performance.</p>
+            </div>
+            <div class="border-l-4 border-blue-600 pl-5">
+              <h3 class="font-bold text-slate-900 mb-2">Manufacturing approach</h3>
+              <p class="text-slate-700 font-medium leading-relaxed">Our manufacturing approach combines decades of engineering experience with a continuous focus on process improvement, product reliability, and customer-specific requirements. We aim to deliver products that meet the practical demands of industrial applications while offering lasting value to our customers.</p>
+            </div>
+          </div>
+        </div>
       </div>
-      
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-        <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl text-center hover:shadow-xl transition-all">
-          <div class="text-4xl lg:text-5xl font-black text-blue-600 mb-2">100%</div>
-          <p class="text-slate-900 font-bold mb-1">Quality Tested</p>
-          <p class="text-slate-600 text-sm">Industrial Power Transmission</p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-50 border-b border-slate-200">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mb-12">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Our Products &amp; Solutions</h2>
+        <p class="text-slate-700 font-medium leading-relaxed">We manufacture power transmission products designed to support a wide range of industrial applications and operating requirements.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {products.map((product) => (
+          <a href={product.href} class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:shadow-xl transition-all">
+            <div class="h-40 overflow-hidden bg-slate-100">
+              <img src={product.image} alt="" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{product.name}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <p class="text-slate-700 font-medium leading-relaxed">We serve industrial customers seeking dependable equipment for machinery, material handling, and other power transmission applications. Our focus is on understanding application requirements and offering suitable solutions that balance performance, reliability, and cost-effectiveness.</p>
+        <p class="text-slate-700 font-medium leading-relaxed">Whether customers require products for standard industrial applications or specific machinery requirements, we strive to provide suitable solutions backed by our engineering experience and manufacturing capabilities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-900 border-b border-slate-800">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mb-12">
+        <p class="text-blue-300 text-xs font-bold uppercase tracking-wider mb-3">Better quality at an affordable price</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-5 tracking-tight">Our Commitment</h2>
+        <p class="text-slate-300 font-medium leading-relaxed mb-4">At EEC, we believe that better quality and affordability should go hand in hand. Our commitment is to deliver dependable industrial products that offer the right balance of quality, performance, and value for money. We understand that equipment reliability and overall operating costs are important considerations for every business.</p>
+        <p class="text-slate-300 font-medium leading-relaxed">Through efficient manufacturing, practical engineering, and a customer-focused approach, we strive to provide cost-effective solutions without compromising our commitment to product quality and performance.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-bold text-white mb-3">Quality Without Compromise</h3>
+          <p class="text-slate-300 leading-relaxed">We focus on manufacturing precision, consistent product quality, and dependable performance to meet the demands of industrial applications.</p>
         </div>
-        <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl text-center hover:shadow-xl transition-all">
-          <div class="text-4xl lg:text-5xl font-black text-blue-600 mb-2">800+</div>
-          <p class="text-slate-900 font-bold mb-1">Successful Installations</p>
-          <p class="text-slate-600 text-sm">Across Heavy Industry Sectors</p>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-bold text-white mb-3">Affordable Solutions</h3>
+          <p class="text-slate-300 leading-relaxed">We work towards providing value-driven products that balance quality and cost, helping customers make practical investment decisions.</p>
         </div>
-        <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl text-center hover:shadow-xl transition-all">
-          <div class="text-4xl lg:text-5xl font-black text-blue-600 mb-2">4900:1</div>
-          <p class="text-slate-900 font-bold mb-1">Max Ratio Range</p>
-          <p class="text-slate-600 text-sm">From 5:1 to 4900:1 in Double Stage</p>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-bold text-white mb-3">Reliable Performance</h3>
+          <p class="text-slate-300 leading-relaxed">We aim to manufacture products that support smooth industrial operations and deliver dependable performance under their intended operating conditions.</p>
         </div>
-        <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl text-center hover:shadow-xl transition-all">
-          <div class="text-4xl lg:text-5xl font-black text-blue-600 mb-2">100%</div>
-          <p class="text-slate-900 font-bold mb-1">Tested & Verified</p>
-          <p class="text-slate-600 text-sm">Noise, Leakage & Load Checked</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white border-b border-slate-200">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mb-12">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Why Choose Elmech Engineering Company?</h2>
+        <p class="text-slate-700 font-medium leading-relaxed">Choosing the right power transmission partner is essential for maintaining productivity and operational efficiency. At EEC, we combine engineering experience, manufacturing capabilities, and a customer-oriented approach to meet our customers' needs.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {reasons.map((reason) => (
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <h3 class="font-bold text-slate-900 mb-2">{reason.title}</h3>
+            <p class="text-slate-600 leading-relaxed">{reason.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl border border-slate-200 bg-white p-8">
+          <p class="text-blue-600 text-xs font-bold uppercase tracking-wider mb-3">Our Vision</p>
+          <p class="text-slate-700 font-medium leading-relaxed">To become a trusted name in industrial power transmission by delivering dependable products, maintaining high standards of quality, and making reliable engineering solutions accessible at reasonable prices.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-8">
+          <p class="text-blue-600 text-xs font-bold uppercase tracking-wider mb-3">Our Mission</p>
+          <p class="text-slate-700 font-medium leading-relaxed">To manufacture quality industrial gearboxes and geared motors through continuous improvement, efficient manufacturing, and practical engineering, while building lasting customer relationships through reliability, value, and service.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-900 p-8 text-white">
+          <p class="text-blue-300 text-xs font-bold uppercase tracking-wider mb-3">Our Promise</p>
+          <p class="text-slate-200 font-medium leading-relaxed mb-5">At Elmech Engineering Company, we believe that a strong business is built on trust, consistent quality, and long-term customer relationships. We strive to deliver more than products. We aim to provide dependable power transmission solutions that support our customers' machinery, productivity, and industrial growth. Every product represents our commitment to engineering, quality, and value.</p>
+          <p class="font-bold text-white">Better Quality. Better Value. Reliable Performance.</p>
         </div>
       </div>
     </div>
